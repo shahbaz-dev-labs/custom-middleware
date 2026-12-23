@@ -1,0 +1,15 @@
+{
+  "name": "custom-middleware",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "logger": "node --watch 1-logger.js",
+    "auth": "node --watch 2-auth.js",
+    "limit": "node --watch 3-rate-limit.js",
+    "all": "node --watch 4-all-together.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
